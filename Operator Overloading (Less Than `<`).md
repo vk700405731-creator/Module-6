@@ -25,7 +25,22 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
-
+~~~python
+class Point:
+   def __init__(self, x=0, y=0):
+       self.x = x
+       self.y = y
+   def __add__(self, other):
+       return Point(self.x + other.x, self.y + other.y)
+# Creating two points
+p1 = Point(1, 2)
+p2 = Point(3, 4)
+# Adding points using the overloaded + operator
+p3 = p1 + p2
+print((p3.x, p3.y)) # Output: (4, 6)
+~~~
 ## Output
+<img width="470" height="218" alt="image" src="https://github.com/user-attachments/assets/365d1ee0-4298-42d9-b8c0-fcc6377bd0d5" />
 
 ## Result
+ a Python program that demonstrates **operator overloading** by overloading the **less than (`<`)** operator using a custom class.
